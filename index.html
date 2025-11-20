@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chạm vào bó hoa</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: #fff1f8;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            font-family: 'Segoe UI', sans-serif;
+            color: #e91e63;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+        }
+
+        .bouquet img {
+            width: 320px;
+            max-width: 90vw;
+            transition: transform 0.35s ease;
+            filter: drop-shadow(0 10px 30px rgba(233, 30, 99, 0.3));
+        }
+
+        .bouquet:hover img {
+            transform: scale(1.1);
+        }
+
+        .hint {
+            margin-top: 30px;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body onclick="window.location.href='tri-an.html'">
+    <h1>20/11 - Tri ân Thầy Cô</h1>
+    <p>Chạm nhẹ vào bó hoa để mở món quà nhỏ!</p>
+    <div class="bouquet">
+        <img src="picture/bohoa.png" alt="Bó hoa tặng cô giáo">
+    </div>
+    <div class="hint">Nhấn vào bất kỳ đâu để tiếp tục</div>
+</body>
+</html>
